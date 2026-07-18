@@ -1,0 +1,18 @@
+fastapi
+uvicorn
+boto3
+python-dotenv
+bcrypt
+pydantic
+email-validator
+
+
+# python -m venv venv
+# venv\Scripts\activate
+# .\venv\Scripts\activate.ps1
+# use any one
+# 1  pip install -r requirements.txt 
+# 2  python -m pip install -r requirements.txt
+# uvicorn app:app --reload server run command
+# any error gets...will code run
+#  pip install python-multipart
